@@ -1,33 +1,36 @@
 class Solution {
 public:
     int candy(vector<int>& ratings) {
-        vector<int> left(ratings.size(),1);
-        int n=ratings.size();
-        left[0]=1;
-        for(int i =1;i<ratings.size();i++){
-            if(ratings[i]>ratings[i-1]){
-               left[i]= left[i-1]+1;
+        int n= ratings.size();
+        int i =1;
+        int sum =1;
+        
+        while(i<n){
+            if(ratings[i]==ratings[i-1]){
+                sum+=1;
+                i++;
+                continue;
 
             }
-            else{
-                left[i]=1;
+            int peak=1;
+            while(i<n && ratings[i]>ratings[i-1]){
+                peak+=1;
+                sum+=peak;
+                i++;
+
+            }
+            int down =1;
+            while(i<n && ratings[i]<ratings[i-1]){
+                sum+=down;
+                down+=1;
+                
+                i++;
+
+            }
+            if(peak<down){
+                sum+=down-peak;
             }
 
-        }
-        int curr = 1;
-        int sum = 0;
-
-        // Right to left traversal
-        for(int i = n-1; i >= 0; i--) {
-
-            if(i < n-1 && ratings[i] > ratings[i+1]) {
-                curr++;
-            }
-            else {
-                curr = 1;
-            }
-
-            sum += max(curr, left[i]);
         }
         return sum;
     }
