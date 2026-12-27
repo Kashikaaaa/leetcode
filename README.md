@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Kashikaaaa/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0045-jump-game-ii](https://github.com/Kashikaaaa/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Kashikaaaa/leetcode/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/Kashikaaaa/leetcode/tree/master/0057-insert-interval) |
@@ -62,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Kashikaaaa/leetcode/tree/master/3894-traffic-signal-color) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Kashikaaaa/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
