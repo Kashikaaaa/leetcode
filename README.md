@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/Kashikaaaa/leetcode/tree/master/0260-single-number-iii) |
 | [0435-non-overlapping-intervals](https://github.com/Kashikaaaa/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Kashikaaaa/leetcode/tree/master/0860-lemonade-change) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/Kashikaaaa/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Greedy
 |  |
 | ------- |
