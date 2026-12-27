@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Kashikaaaa/leetcode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Kashikaaaa/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Kashikaaaa/leetcode/tree/master/0137-single-number-ii) |
+| [0189-rotate-array](https://github.com/Kashikaaaa/leetcode/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/Kashikaaaa/leetcode/tree/master/0260-single-number-iii) |
 | [0435-non-overlapping-intervals](https://github.com/Kashikaaaa/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0860-lemonade-change](https://github.com/Kashikaaaa/leetcode/tree/master/0860-lemonade-change) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Kashikaaaa/leetcode/tree/master/0189-rotate-array) |
 | [3894-traffic-signal-color](https://github.com/Kashikaaaa/leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -67,4 +69,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Kashikaaaa/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/Kashikaaaa/leetcode/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
