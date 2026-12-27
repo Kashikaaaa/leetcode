@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Kashikaaaa/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [3894-traffic-signal-color](https://github.com/Kashikaaaa/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -52,4 +53,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Kashikaaaa/leetcode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/Kashikaaaa/leetcode/tree/master/0260-single-number-iii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Kashikaaaa/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Kashikaaaa/leetcode/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Kashikaaaa/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
